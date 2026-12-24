@@ -36,6 +36,12 @@ export function installInput(canvas) {
     }
     if (key === 'escape' && G.mode === 'map') { G.mode = 'play'; return; }
     if (key === 'n') { setMuted(!G.muted); showToast(G.muted ? 'Sound off (N)' : 'Sound on (N)'); return; }
+    if (key === 'q' && G.mode === 'play') {
+      G.showRoute = G.showRoute === false;
+      showToast(G.showRoute ? 'Golden quest route shown (Q)' : 'Golden quest route hidden — navigate by map and landmarks (Q)');
+      sfx.ui();
+      return;
+    }
     if (G.mode !== 'play') return;
     if (key === ' ') interact();
     if (key === 'e') {
