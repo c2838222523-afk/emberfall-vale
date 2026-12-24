@@ -36,6 +36,7 @@ minimap and a full-screen map with explored fog.
 | Mouse click | Drop a navigation pin |
 | Mouse wheel | Zoom camera |
 | N | Toggle sound |
+| Q | Show/hide the golden quest route (navigate by map and landmarks) |
 
 ## Run it
 
