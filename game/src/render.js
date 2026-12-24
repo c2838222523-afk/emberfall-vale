@@ -140,7 +140,7 @@ function drawRoads(ctx, x0, y0, x1, y1) {
 
 // The golden dashed route to the quest target, marching toward the goal.
 function drawRoute(ctx) {
-  if (G.mode === 'title') return;
+  if (G.mode === 'title' || G.showRoute === false) return;
   const pts = questRoute();
   if (pts.length < 2) return;
   ctx.save();
